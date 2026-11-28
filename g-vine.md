@@ -117,7 +117,7 @@ I am following [this paper](https://msp.org/ent/2023/2-1/ent-v2-n1-p03-s.pdf) th
 
 ##### Mathematical Underpinnings of the Standard Model of Particle Physics
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  The classical fields whose corresponding quantum field theories constitute the standard model are sections of vector bundles satisfying partial differential equations. The standard model Lagrangian contains terms describing the dynamics and interactions of fermions (matter particles, modeled by spinors), gauge bosons (interaction particles, modeled by connections), and the Higgs mechanism (a reduction of the structure group of a principal G-bundle induced by a section of an associated bundle). In this expository talk, I will describe the algebraic and differential geometric motivations behind these terms, and comment on some of the physics. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  The classical fields whose corresponding quantum field theories constitute the standard model are sections of vector bundles satisfying partial differential equations. The standard model Lagrangian contains terms describing the dynamics and interactions of fermions (matter particles, modeled by spinors), gauge bosons (interaction particles, modeled by connections), and the Higgs mechanism (a reduction of the structure group of a principal $G$-bundle induced by a section of an associated bundle). In this expository talk, I will describe the algebraic and differential geometric motivations behind these terms, and comment on some of the physics. 
 
 
 ----
