@@ -28,11 +28,11 @@ click on the name for the abstract below
 
  | Time           |    |       12/2         |   | 12/3                  |    | 12 /4 |
  |  :----:        |--- |    :----:          |---| :----:                | --- | :----: |
- |  9:30  - 11:00 |    |    [Erin Delargy](#erin-delargy) |   | [Jin Kunwoo Lee](#jin-kunwoo-lee)         | | [Kaixin Wang](#kaixin-wang)
+ |  10:00  - 12:00 |    |    [Erin Delargy](#erin-delargy) |   | [Jin Kunwoo Lee](#jin-kunwoo-lee)         | | [Kaixin Wang](#kaixin-wang)
  |                |    |                    |   |                       |
- |  12:00 - 1:00 |    |    [Frontiers](https://math.duke.edu/events/frontiers-mathematics-seminar-i)     |   |                | | 
+ |  12:00 - 1:00 |    |       |   |                | | 
  |                |    |                    |   |                       |
- |  1:30 -   2:30 |    |        |   |  [Frontiers](https://math.duke.edu/events/frontiers-mathematics-seminar-i)       |
+ |  1:30 -   2:30 |    |        |   |        |
  |                |    |                    |   |                       |
  |  3:00 - 4:00 |    |      Kaixin Wang's denfense  |   |    | 
 
@@ -66,7 +66,7 @@ click on the name for the abstract below
  |  :----:        |--- |    :----:          |---| :----:                | --- | :----: |
  |  9:00  - 10:15 |    |    [Turner McLaurin](#turner-mclaurin) |   | [David Schmidt](#david-schmidt)         | | 
  |                |    |                    |   |                       |
- |  10:45 - 12:00 |    |    [Zachariah Zobair](#zachariah-zobair)     |   | [Kevin Le](#kevin-le)              | | [Simon MacLean](#simon-maclean)
+ |  10:45 - 12:00 |    |        |   | [Kevin Le](#kevin-le)              | | [Simon MacLean](#simon-maclean)
  |                |    |                    |   |                       |
  |  1:30 -   3:30 |    |      X@Hongkai    |   |  [Ruijie Zhang](#ruijie-zhang)         |
  |                |    |                    |   |                       |
@@ -115,7 +115,10 @@ I am following [this paper](https://msp.org/ent/2023/2-1/ent-v2-n1-p03-s.pdf) th
 
 #### David Schmidt
 
-TBB
+##### Mathematical Underpinnings of the Standard Model of Particle Physics
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  The classical fields whose corresponding quantum field theories constitute the standard model are sections of vector bundles satisfying partial differential equations. The standard model Lagrangian contains terms describing the dynamics and interactions of fermions (matter particles, modeled by spinors), gauge bosons (interaction particles, modeled by connections), and the Higgs mechanism (a reduction of the structure group of a principal G-bundle induced by a section of an associated bundle). In this expository talk, I will describe the algebraic and differential geometric motivations behind these terms, and comment on some of the physics. 
+
 
 ----
 
@@ -125,11 +128,6 @@ TBC
 
 ----
 
-#### Zachariah Zobair
-
-TBD
-
-----
 
 #### Simon MacLean
 
