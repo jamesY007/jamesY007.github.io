@@ -62,11 +62,11 @@ TBZ
 
 click on the name for the abstract below
 
- | Time           |    |       12/5         |   | 12/6                  |    | 12 /7 |
- |  :----:        |--- |    :----:          |---| :----:                | --- | :----: |
- |  9:00  - 10:15 |    |    [Turner McLaurin](#turner-mclaurin) |   | [David Schmidt](#david-schmidt)         | | 
+ | Time           |    |       12/5         |   | 12/6                  |    
+ |  :----:        |--- |    :----:          |---| :----:                |
+ |  9:00  - 10:15 |    |    [Turner McLaurin](#turner-mclaurin) |   | [David Schmidt](#david-schmidt)         
  |                |    |                    |   |                       |
- |  10:45 - 12:00 |    |        |   | [Kevin Le](#kevin-le)              | | [Simon MacLean](#simon-maclean)
+ |  10:45 - 12:00 |    |        |   | [Kevin Le](#kevin-le)              | | 
  |                |    |                    |   |                       |
  |  1:30 -   3:30 |    |      X@Hongkai    |   |  [Ruijie Zhang](#ruijie-zhang)         |
  |                |    |                    |   |                       |
@@ -125,13 +125,6 @@ I am following [this paper](https://msp.org/ent/2023/2-1/ent-v2-n1-p03-s.pdf) th
 #### Ezra Jordan Aylaian
 
 TBC
-
-----
-
-
-#### Simon MacLean
-
-TBE
 
 ----
 
