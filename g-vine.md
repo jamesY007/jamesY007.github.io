@@ -26,7 +26,7 @@ click on the name for the abstract below
 
 
 
- | Time           |    |       12/2         |   | 12/3                  |    | 12 /4 |
+ | Time           |    |       12/2         |   | 12/3                  |    | 12/4 |
  |  :----:        |--- |    :----:          |---| :----:                | --- | :----: |
  |  10:00  - 12:00 |    |    [Erin Delargy](#erin-delargy) |   | [Jin Kunwoo Lee](#jin-kunwoo-lee)         | | [Kaixin Wang](#kaixin-wang)
  |                |    |                    |   |                       |
