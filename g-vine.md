@@ -128,7 +128,7 @@ I am following [this paper](https://msp.org/ent/2023/2-1/ent-v2-n1-p03-s.pdf) th
 
 ##### Visualizing Knotted Surfaces in 4-Space
 
-$3$-dimensional thinkers find 4-dimensional space confusing. However, you too can open your fourth eye and learn how to visualize the fourth dimension. In this year’s highly-anticipated Grapevine finale, you will learn how to draw beautiful pictures of knotted surfaces inside $4$-space. There will be a halftime show. No low-dimensional topology background is assumed.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $3$-dimensional thinkers find 4-dimensional space confusing. However, you too can open your fourth eye and learn how to visualize the fourth dimension. In this year’s highly-anticipated Grapevine finale, you will learn how to draw beautiful pictures of knotted surfaces inside $4$-space. There will be a halftime show. No low-dimensional topology background is assumed.
 
 ----
 
