@@ -48,9 +48,9 @@ click on the name for the abstract below
 
 #### Jin Kunwoo Lee
 
-We will show that all limits of discrete series have non-zero $\mathfrak{n}$-cohomology, resolving a question on the degeneration of the Hochschild-Serre Spectral sequence that was mentioned in the previous Grapevine seminar. Unlike the original proof of non-vanishing given in 2025, we will not use the result of Soergel.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We will show that all limits of discrete series have non-zero $\mathfrak{n}$-cohomology, resolving a question on the degeneration of the Hochschild-Serre Spectral sequence that was mentioned in the previous Grapevine seminar. Unlike the original proof of non-vanishing given in 2025, we will not use the result of Soergel.
 
-We also discuss a result on cohomological non-vanishing of a branching law for the totally degenerate limit of discrete series of $\mathrm{SU}(2,1)$ and ¼ eigenvalue Maass forms. The first hour will recall background in Hodge theory and representation theory. If time permits, just like last year I will raise some speculation, this time about the translation functor.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We also discuss a result on cohomological non-vanishing of a branching law for the totally degenerate limit of discrete series of $\mathrm{SU}(2,1)$ and ¼ eigenvalue Maass forms. The first hour will recall background in Hodge theory and representation theory. If time permits, just like last year I will raise some speculation, this time about the translation functor.
 
 ----
 
@@ -105,7 +105,7 @@ click on the name for the abstract below
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We will develop the Langlands-Shahidi method for representations of general linear groups over a finite field. This includes defining the associated gamma factors and proving multiplicity. Time permitting, we'll discuss applications and the Bessel function.
  
-I am following [this paper](https://msp.org/ent/2023/2-1/ent-v2-n1-p03-s.pdf) that served as a basis for an REU I participated in.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I am following [this paper](https://msp.org/ent/2023/2-1/ent-v2-n1-p03-s.pdf) that served as a basis for an REU I participated in.
 
 ----
 
