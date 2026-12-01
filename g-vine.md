@@ -70,7 +70,7 @@ click on the name for the abstract below
  |                |    |                    |   |                       |
  |  10:45 - 12:00 |    |        |   | [Kevin Le](#kevin-le)              | | 
  |                |    |                    |   |                       |
- |  1:30 -   3:30 |    |      [X@Hongkai](#https://www.evite.com/event/018CIIAE4SKDAA7ECEPRZVRFJI77HI?gid=009FIIAE4SKDAA7ECEPRZVRFMLYJMI&emhm5=41c834aea546afc31796fec0147d6110&emhs1=9cc3601404876a069225ac9d4632b875843d6ba3&emhs2=7fa30bdcd205eca4abb5e5f3ef7a53f5bb3d0881bca039c60feaa02588aa4984&utm_campaign=view_invitation_bt&utm_content=&utm_medium=email&utm_source=GUEST_CONFIRM_RSVP_PLUS)    |   |  [Ruijie Zhang](#ruijie-zhang)         |
+ |  1:30 -   3:30 |    |    X@Hongkai    |   |  [Ruijie Zhang](#ruijie-zhang)         |
  |                |    |                    |   |                       |
  |  4:00 -   6:00 |    |      [HaoYun Yao](#haoyun-yao)  |   | [Ezra Jordan Aylaian](#ezra-jordan-aylaian)   | 
  |                |    |                    |   |                       |
