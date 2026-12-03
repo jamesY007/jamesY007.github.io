@@ -4,8 +4,8 @@
 - name: CV
   link: /files/CV.pdf
   
-- name: Some links
-  link: /index.html
+- name: Links
+  link: /links.html
   
 - name: Blog
   link: /blog.html
