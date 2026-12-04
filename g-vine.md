@@ -66,7 +66,7 @@ click on the name for the abstract below
 
  | Time           |    |       12/5         |   | 12/6                  |    
  |  :----:        |--- |    :----:          |---| :----:                |
- |  9:00  - 10:15 |    |       | [David Schmidt](#david-schmidt)         
+ |  9:00  - 10:15 |    |       || [David Schmidt](#david-schmidt)         
  |                |    |                    |   |                       |
  |  10:45 - 12:00 |    |        |   | [Kevin Le](#kevin-le)              | | 
  |                |    |                    |   |                       |
