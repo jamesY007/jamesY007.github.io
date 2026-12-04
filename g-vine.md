@@ -66,7 +66,7 @@ click on the name for the abstract below
 
  | Time           |    |       12/5         |   | 12/6                  |    
  |  :----:        |--- |    :----:          |---| :----:                |
- |  9:00  - 10:15 |    |    [Turner McLaurin](#turner-mclaurin) |   | [David Schmidt](#david-schmidt)         
+ |  9:00  - 10:15 |    |       | [David Schmidt](#david-schmidt)         
  |                |    |                    |   |                       |
  |  10:45 - 12:00 |    |        |   | [Kevin Le](#kevin-le)              | | 
  |                |    |                    |   |                       |
@@ -106,12 +106,6 @@ click on the name for the abstract below
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We will develop the Langlands-Shahidi method for representations of general linear groups over a finite field. This includes defining the associated gamma factors and proving multiplicity. Time permitting, we'll discuss applications and the Bessel function.
  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I am following [this paper](https://msp.org/ent/2023/2-1/ent-v2-n1-p03-s.pdf) that served as a basis for an REU I participated in.
-
-----
-
-#### Turner McLaurin
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This talk is aimed to answer the following question: what is a Gestalten? 
 
 ----
 
