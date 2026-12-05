@@ -81,7 +81,7 @@ click on the name for the abstract below
 #### HaoYun Yao 
 ##### Global warming
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An introduction to the global theory of automorphic forms starting from Tate's thesis and building to the definition of the $L$-functions of Godement-Jaquet. Special focus will be paid to the global Whittaker function.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An introduction to the global theory of automorphic forms starting from Tate's thesis and building to the definition of the $L$-functions of Jacquet-Langlands. Special focus will be paid to the global Whittaker function.
 
 ----
 
